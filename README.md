@@ -1,6 +1,20 @@
+<div align="center">
+
 # Taming Estimation Error in Portfolio Optimization
 
+**A study of distributionally robust portfolios and the risk of estimated inputs.**
+
+`Wasserstein distance · Portfolio optimization · Backtesting`
+
+[Research question](#research-question) · [Results](#results) · [Run](#running-the-code)
+
+</div>
+
+---
+
 A replication and empirical study of Wasserstein distributionally robust mean-variance (DRMV) portfolio selection. The project compares classical mean-variance optimization with robust portfolios and simple benchmarks using nine SPDR sector ETFs.
+
+> **At a glance:** Compare a Wasserstein-robust approach with classical mean-variance portfolios and simple benchmarks using nine sector ETFs. The results show a trade-off between returns and risk in the reported sample.
 
 ## Research question
 
@@ -35,7 +49,11 @@ Rolling DRMV had a smaller drawdown than equal-weight and SPY, but lower return 
 
 ![Cumulative returns](results/figures/fig1_cumulative_returns.png)
 
+<p align="center"><sub>Cumulative performance across the compared strategies; historical results do not guarantee future outcomes.</sub></p>
+
 ![Drawdowns](results/figures/fig2_drawdowns.png)
+
+<p align="center"><sub>Drawdowns show the path and depth of losses from previous portfolio peaks.</sub></p>
 
 ## Limitations
 
